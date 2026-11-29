@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tg-nakrutka-gid.github.io/sitemap.xml
